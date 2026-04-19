@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "MMDL4FetalLungAna"
+version = "0.1.0"
+description = "Minimal release package for multimodal fetal lung development classification."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "Pillow>=10.0.0",
+    "scikit-learn>=1.3.0",
+]
+
+[tool.setuptools]
+packages = ["src"]
